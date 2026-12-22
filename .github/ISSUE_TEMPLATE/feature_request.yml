@@ -1,0 +1,35 @@
+name: Feature Request
+description: Propose a new sandbox scenario, learning topic, or workflow improvement.
+labels:
+  - enhancement
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem Statement
+      description: Describe the learning gap or workflow limitation this feature addresses.
+      placeholder: Explain what is missing or hard to practice...
+    validations:
+      required: true
+
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed Solution
+      description: Outline the desired behavior, scenario steps, or configuration changes.
+      placeholder: Describe how this feature should work...
+    validations:
+      required: true
+
+  - type: dropdown
+    id: target_area
+    attributes:
+      label: Target Area
+      description: Select the part of the repository this request applies to.
+      options:
+        - Sandbox CLI & Scenarios
+        - Learning Notes & Documentation
+        - GitHub Workflows & Governance
+        - Testing & Tooling
+    validations:
+      required: true

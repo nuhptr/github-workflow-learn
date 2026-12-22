@@ -1,0 +1,42 @@
+name: Bug Report
+description: Report a defect in a sandbox scenario, CLI command, or workflow configuration.
+labels:
+  - bug
+body:
+  - type: textarea
+    id: summary
+    attributes:
+      label: Bug Summary
+      description: Provide a clear and concise description of what went wrong.
+      placeholder: Describe the unexpected behavior...
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to Reproduce
+      description: List the exact commands or actions needed to reproduce the issue.
+      placeholder: |
+        1. Run `bun run lab ...`
+        2. Observe the error output
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected Behavior
+      description: Describe what you expected to happen instead.
+      placeholder: Explain the expected result...
+    validations:
+      required: true
+
+  - type: input
+    id: environment
+    attributes:
+      label: Environment
+      description: Specify your operating system, Bun version, and Git version.
+      placeholder: "macOS 15, Bun 1.2.x, Git 2.47.x"
+    validations:
+      required: true
