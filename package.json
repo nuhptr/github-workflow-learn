@@ -1,0 +1,22 @@
+{
+  "name": "github-workflow-learn",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Structured Git and GitHub workflow learning laboratory with hands-on sandbox scenarios.",
+  "type": "module",
+  "scripts": {
+    "lab": "bun run sandbox/index.ts",
+    "lab:list": "bun run sandbox/index.ts list",
+    "lab:all": "bun run sandbox/index.ts run-all",
+    "test": "bun test",
+    "typecheck": "bunx tsc --noEmit",
+    "format": "bunx prettier --write .",
+    "format:check": "bunx prettier --check .",
+    "security:audit": "bun audit"
+  },
+  "devDependencies": {
+    "@types/bun": "latest",
+    "prettier": "latest",
+    "typescript": "latest"
+  }
+}

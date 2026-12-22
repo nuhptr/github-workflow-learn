@@ -1,0 +1,15 @@
+# Dependencies
+node_modules/
+
+# Disposable sandbox runs
+.sandbox/
+
+# Local secret environment files (keep .env.schema tracked)
+.env
+.env.local
+.env.*.local
+
+# OS and editor artifacts
+.DS_Store
+.vscode/
+.idea/
