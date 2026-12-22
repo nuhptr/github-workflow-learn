@@ -15,9 +15,12 @@ Project guidance for AI coding agents working in `github-workflow-learn`.
 - `merging-and-conflicts/` — Fast-forward vs. 3-way merge, conflict markers, systematic conflict resolution, `merge --abort`
 - `pull-requests-and-reviews/` — PR lifecycle, PR description standards, `[Blocker]`/`[Suggestion]`/`[Nit]` review etiquette, merge strategies
 - `recovery-and-history/` — `amend`, `stash`, `reset` vs. `revert`, `cherry-pick`, interactive `rebase`, `reflog`, `bisect`, SemVer `tag`
+- `releases-and-issues/` — Issue Forms, PR closing keywords, GitHub Flow vs. Simplified Git-Flow, SemVer Releases & `.github/release.yml`
+- `security-and-governance/` — Repository Rulesets, `CODEOWNERS`, signed commits, Dependabot, Secret Scanning & Push Protection
 - `visual-and-gui-tools/` — Terminal commit graph aliases, GUI vs. CLI tradeoffs, visual hunk staging
+- `workflow-automation/` — GitHub Actions CI/CD, least-privilege `permissions`, `concurrency`, matrix/caching, security hardening
 - `sandbox/` — SOLID modular TypeScript + Bun CLI runner for isolated disposable Git experiments (no MVVM/MVC/MVP)
-- `.github/pull_request_template.md` — Reusable Pull Request template
+- `.github/` — CI workflow (`workflows/ci.yml`), `CODEOWNERS`, `dependabot.yml`, `release.yml`, PR template, and YAML Issue Forms
 - `.env.schema` — Varlock schema for sandbox environment variables
 
 ## Architecture & Coding Standards

@@ -1,0 +1,11 @@
+# Default repository owner for all unmatched paths
+* @nuhptr
+
+# GitHub workflows, templates, and governance policies
+/.github/ @nuhptr
+
+# Disposable Git sandbox CLI and verification tests
+/sandbox/ @nuhptr
+
+# Learning module notes across top-level topic directories
+/*/note.md @nuhptr
